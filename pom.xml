@@ -242,9 +242,9 @@
         <repository.snapshot.id>cloudsmith</repository.snapshot.id>
         <repository.snapshot.name>Cloudsmith Snapshots Repository</repository.snapshot.name>
         <repository.snapshot.url>https://maven.cloudsmith.io/killbill/${repository.cloudsmith.repo}/</repository.snapshot.url>
-        <shiro.version>2.2.1</shiro.version>
+        <shiro.version>3.0.2</shiro.version>
         <skipTests>false</skipTests>
-        <slf4j.version>2.0.18</slf4j.version>
+        <slf4j.version>2.0.20</slf4j.version>
         <surefireArgLine>-Xmx${build.jvmsize} --illegal-access=permit</surefireArgLine>
         <swagger.version>2.2.28</swagger.version>
     </properties>
@@ -586,7 +586,6 @@
                 <groupId>org.apache.shiro</groupId>
                 <artifactId>shiro-guice</artifactId>
                 <version>${shiro.version}</version>
-                <classifier>jakarta</classifier>
             </dependency>
             <dependency>
                 <groupId>org.apache.shiro</groupId>
@@ -597,7 +596,6 @@
                 <groupId>org.apache.shiro</groupId>
                 <artifactId>shiro-web</artifactId>
                 <version>${shiro.version}</version>
-                <classifier>jakarta</classifier>
             </dependency>
             <dependency>
                 <groupId>org.assertj</groupId>
