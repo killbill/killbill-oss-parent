@@ -81,7 +81,7 @@ jobs:
         uses: actions/checkout@v6
         with:
           repository: killbill/killbill
-          ref: refs/heads/master
+          ref: refs/heads/update-jjwt-javasist
           path: killbill
       - name: Setup Java
         uses: actions/setup-java@v5
@@ -246,7 +246,7 @@ jobs:
         ref-client-java:
           - refs/heads/master
         ref-killbill:
-          - refs/heads/master
+          - refs/heads/update-jjwt-javasist
     steps:
       - name: Checkout killbill-oss-parent
         uses: actions/checkout@v6
