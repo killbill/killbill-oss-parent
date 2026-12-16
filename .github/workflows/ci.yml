@@ -81,7 +81,7 @@ jobs:
         uses: actions/checkout@v6
         with:
           repository: killbill/killbill
-          ref: refs/heads/master
+          ref: refs/heads/update-jjwt-javasist
           path: killbill
       - name: Setup Java
         uses: actions/setup-java@v5
